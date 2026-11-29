@@ -1,0 +1,8 @@
+{
+  "name": "ai-sudoku-vision-tutor",
+  "version": "1.0.0",
+  "description": "Sudoku Vision & Tutor with Gemini AI and local solver",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "@google/generative-ai": "^0.24.1", "dotenv": "^16.4.7" }
+}
